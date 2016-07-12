@@ -1,1 +1,1 @@
-Welcome to the Learning-Notes wiki!
+这里将会添加一系列 Android 相关的笔记，大部分主题取自 《Android 开发艺术探索》，但不限于书中提到的。
